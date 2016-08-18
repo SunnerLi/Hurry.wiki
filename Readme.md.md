@@ -37,7 +37,7 @@ This project use BeagleBone-Black as the microprocessor of the smart-band. Two L
 
 the smart band is implemented by beaglebone-black devC. The program is written by C. The environment is Ubuntu 14.04. 
 
-Notice: The smart band communicate with the smart phone over bluetooth. The Bluetooth transfer program might not work at whole linux system. It depend on which the OS support the serial protocol. Some contributor implement on debian, but it didn't work.
+Notice: The smart band communicate with the smart phone over bluetooth. The Bluetooth transfer program might not work at some linux system. It depend on which the OS support the serial protocol.    
 
 License
 ---------------------
