@@ -5,7 +5,11 @@ title: SunChat
 
 # Hurry
 
-Hurry is a open source project that can tell you the nearest toilet. The project origin name is (Hurry - A Nearest Bathroom Guiding system Actuate By Smart-Band)
+Hurry is a open source project that can tell you the nearest toilet. The project origin name is (Hurry - A Nearest Bathroom Guiding system Actuate By Smart-Band)    
+<p align="center">
+  <img src="https://github.com/SunnerLi/Hurry/blob/master/Img/hurry_icon.png" height=256 width=256/>
+</p>
+
 
 ## Idea about Hurry
 
