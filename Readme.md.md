@@ -23,13 +23,15 @@ you can just apply this system in Kaohsiung(in Taiwan). Maybe you can add other 
 
 This project use BeagleBone-Black as the microprocessor of the smart-band. Two LED light to show the status of the band. The band also have bluetooth dongle to pass the data that the APP would receive. On the other hand, the APP would detect where you are and show you the way after smart-phone accept the bluetooth signal.
 
-## Type of toilet
-* KFC, Mcdonald
-* Popular Gas-Station
-* MRT
-* Popular Convenience Store
-* Popular department Store
-* Hope you add some...
+## Type of toilet    
+```
+* KFC, Mcdonald    
+* Popular Gas-Station    
+* MRT    
+* Popular Convenience Store    
+* Popular department Store    
+* Hope you add some...    
+```
 
 ## Equipment of Smart Band
 
