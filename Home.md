@@ -6,12 +6,12 @@ Hurry is a open source project that can tell you the nearest toilet. The project
 </p>
     
     
-Read me
+Read Me
 -------------------
 see [this](https://github.com/SunnerLi/Hurry/wiki/Readme.md)    
     
     
-New toilet   
+New Toilet   
 -------------------
 see [this](https://github.com/SunnerLi/Hurry/wiki/New-toilet-list)    
     
