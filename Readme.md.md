@@ -6,7 +6,9 @@ title: SunChat
 # Hurry
 ### A Nearest Bathroom Guiding system Actuate By Smart-Band
 [![Packagist](https://img.shields.io/packagist/l/doctrine/orm.svg?maxAge=2592000)]()
-[![Packagist](https://img.shields.io/badge/First Date-2015.08.31-brightgreen.svg)]()
+[![Packagist](https://img.shields.io/badge/First Commit Date-2015.08.31-brightgreen.svg)]()
+[![Packagist](https://img.shields.io/badge/Last Commit Date-2016.07.27-brightgreen.svg)]()
+[![Packagist](https://img.shields.io/badge/Branch-4-orange.svg)]()
 [![Packagist](https://img.shields.io/badge/Commit-50+-red.svg)]()</br>   
 
 
