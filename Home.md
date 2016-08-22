@@ -16,7 +16,7 @@ New toilet
 see [this](https://github.com/SunnerLi/Hurry/wiki/New-toilet-list)    
     
     
-Fodlder Contain    
+Folder Contain    
 -------------------    
 ```
 * Img  : store the related image
