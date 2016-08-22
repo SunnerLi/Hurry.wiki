@@ -6,7 +6,9 @@ title: SunChat
 # Hurry
 ### A Nearest Bathroom Guiding system Actuate By Smart-Band
 [![Packagist](https://img.shields.io/packagist/l/doctrine/orm.svg?maxAge=2592000)]()
-[![Packagist](https://img.shields.io/badge/First Date-1.0.0-brightgreen.svg)]()</br>   
+[![Packagist](https://img.shields.io/badge/First Date-2015.08.31-brightgreen.svg)]()
+[![Packagist](https://img.shields.io/badge/Commit-50+-red.svg)]()</br>   
+
 
 Hurry is a open source project that can tell you the nearest toilet. The project is operated under bitbucket, and it moves to github now.    
 <p align="center">
