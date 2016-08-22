@@ -11,6 +11,11 @@ Read me
 see [this](https://github.com/SunnerLi/Hurry/wiki/Readme.md)    
     
     
+New toilet   
+-------------------
+see [this](https://github.com/SunnerLi/Hurry/wiki/New-toilet-list)    
+    
+    
 Fodlder Contain    
 -------------------    
 ```
