@@ -12,10 +12,12 @@ see [this](https://github.com/SunnerLi/Hurry/wiki/Readme.md)
     
     
 Fodlder Contain    
--------------------
+-------------------    
+```
 * Img  : store the related image
 * app  : store the whole app source code
 * belt : store the hardware and software of the smart belt
 * chart: store the flowchart of the software
 * pps  : store the final proposal of this project
 * video: store the demo video
+```
